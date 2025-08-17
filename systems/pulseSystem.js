@@ -14,7 +14,7 @@ export const setupPulseSystem = (engine, bacteria, renderSystem) => {
 
       bacterium.updateAppearance(currentTime);
       bacterium.move();
-      // bacterium.emitPulse(currentTime);
+      bacterium.emitPulse(currentTime);
       bacterium.updatePulses(currentTime);
     });
   });

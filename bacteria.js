@@ -13,7 +13,7 @@ const runner = createRunner();
 
 // Create game entities
 const walls = createWalls(render.options.width, render.options.height);
-const bacteria = Array(1)
+const bacteria = Array(100)
   .fill()
   .map(() => createBacterium(render.options.width, render.options.height));
 
